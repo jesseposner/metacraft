@@ -13,7 +13,7 @@ A protocol for the arc of a working session with an AI agent. Not a rigid checkl
 
 The deeper point: context windows are not infinite, memory compaction is not optional, and sessions end whether you plan for it or not. Design around these constraints instead of being surprised by them.
 
-This covers the full arc. For a lighter mid-session pause, see [Gather](gather.md).
+This covers the full arc. For a lighter mid-session pause, see [Gather](../gather/SKILL.md).
 
 ## When to use it
 

@@ -14,11 +14,11 @@ These patterns are tool-agnostic. They work across Claude Code, Codex, and other
 
 | Skill | Description |
 |---|---|
-| [Gather](skills/gather.md) | Mid-session composting. Pause, collect, commit, clean the ground. |
-| [Meta-Agent](skills/meta-agent.md) | One agent stays high. Never descends into implementation. |
-| [Genesis](skills/genesis.md) | Close the circle before opening the work. |
-| [Session Lifecycle](skills/session-lifecycle.md) | Design for session boundaries instead of being surprised by them. |
-| [Tmux Lanes](skills/tmux-lanes.md) | Your tmux window is an instrument. Tune it. |
+| [Gather](skills/gather/SKILL.md) | Mid-session composting. Pause, collect, commit, clean the ground. |
+| [Meta-Agent](skills/meta-agent/SKILL.md) | One agent stays high. Never descends into implementation. |
+| [Genesis](skills/genesis/SKILL.md) | Close the circle before opening the work. |
+| [Session Lifecycle](skills/session-lifecycle/SKILL.md) | Design for session boundaries instead of being surprised by them. |
+| [Tmux Lanes](skills/tmux-lanes/SKILL.md) | Your tmux window is an instrument. Tune it. |
 | [Lanes Status](skills/lanes-status/SKILL.md) | Quick view of every pane: what's running, what's idle, what's ready. |
 | [Lanes Plan](skills/lanes-plan/SKILL.md) | Propose lane allocations with sequencing logic. |
 

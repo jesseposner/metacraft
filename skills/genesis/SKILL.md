@@ -32,7 +32,7 @@ Define the meta-process itself. This is constitutional: you're deciding how work
 **Define the roles.** Who does what. Not just "agent A writes code." Specifically:
 - What types of agents are available (research, planning, coding, meta)
 - What harness each one runs in, and why (different tools have different strengths)
-- How the human operator and the meta-agent divide responsibility (see [Meta-Agent](meta-agent.md) for the boundary)
+- How the human operator and the meta-agent divide responsibility (see [Meta-Agent](../meta-agent/SKILL.md) for the boundary)
 
 **Define the feedback loops.** How agents report back. This is where most multi-agent projects silently fail:
 - Work agents should persist significant outputs to files at known locations, not just in chat
@@ -69,7 +69,7 @@ Consider keeping these files in a separate repo from the project's source code. 
 - The state file reflects reality
 - Any agent could read these files cold and know how to participate
 
-Then begin. The meta-process is now running. From here, the [Meta-Agent](meta-agent.md) manages it using [Session Lifecycle](session-lifecycle.md), [Tmux Lanes](tmux-lanes.md), and [Gather](gather.md).
+Then begin. The meta-process is now running. From here, the [Meta-Agent](../meta-agent/SKILL.md) manages it using [Session Lifecycle](../session-lifecycle/SKILL.md), [Tmux Lanes](../tmux-lanes/SKILL.md), and [Gather](../gather/SKILL.md).
 
 ## Anti-patterns
 

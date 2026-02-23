@@ -13,7 +13,7 @@ When you're running multiple AI agents in parallel, each in its own tmux pane, t
 
 This skill turns the tmux window into a managed workspace: visible state, deliberate allocation, clean handoffs.
 
-Executable sub-skills: [lanes-status](lanes-status/SKILL.md) for a quick status view, [lanes-plan](lanes-plan/SKILL.md) for allocation proposals.
+Executable sub-skills: [lanes-status](../lanes-status/SKILL.md) for a quick status view, [lanes-plan](../lanes-plan/SKILL.md) for allocation proposals.
 
 ## When to use it
 

@@ -11,11 +11,11 @@ One agent flies high. It holds the strategic context, names what nobody's notici
 
 The meta-agent is a role, not a tool. In a multi-agent workflow, one agent (or one human-agent pair) holds the strategic context while others do the deep work. The meta-agent's job is to protect that context from contamination by implementation detail, and to ensure the work stays coherent across lanes.
 
-This skill defines what the meta-agent *is*. For how to initialize one into a running project, see [Genesis](genesis.md). For the skills it uses once running, see [Session Lifecycle](session-lifecycle.md), [Tmux Lanes](tmux-lanes.md), and [Gather](gather.md).
+This skill defines what the meta-agent *is*. For how to initialize one into a running project, see [Genesis](../genesis/SKILL.md). For the skills it uses once running, see [Session Lifecycle](../session-lifecycle/SKILL.md), [Tmux Lanes](../tmux-lanes/SKILL.md), and [Gather](../gather/SKILL.md).
 
 ## When to use it
 
-Read this when you're about to create a meta-agent. Hand it to the agent that will assume the role, or read it yourself to set the frame before running [Genesis](genesis.md).
+Read this when you're about to create a meta-agent. Hand it to the agent that will assume the role, or read it yourself to set the frame before running [Genesis](../genesis/SKILL.md).
 
 You want a meta-agent when:
 - A project has more than one concurrent agent or work stream
